@@ -1,0 +1,18 @@
+{
+  "name": "dsabry-3d-commerce",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DSABRY — 3D Turning-Well Social Commerce & Shoppable Reels Store with Private Owner Admin Studio",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
